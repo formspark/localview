@@ -30,7 +30,8 @@
     "format": "prettier --write . --ignore-path .gitignore",
     "lint": "tsc --noEmit",
     "prepare": "husky",
-    "start": "tsup src/cli.ts --format cjs --watch"
+    "start": "tsup src/cli.ts --format cjs --watch",
+    "test": "node --test \"src/**/*.test.ts\""
   },
   "dependencies": {
     "@clack/prompts": "^1.3.0",
